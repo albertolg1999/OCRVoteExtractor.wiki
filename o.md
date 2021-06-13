@@ -1,1 +1,0 @@
-github.com/albertolg1999/OCRVoteExtractor/blob/desarrollo/imagenes%20wiki/presentacion1.PNG
