@@ -1,0 +1,1 @@
+OCRVoteExtractor/imagenes wiki/Analisis1.PNG
